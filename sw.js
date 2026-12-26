@@ -1,4 +1,4 @@
-const CACHE = "getfit-meals-v2";
+const CACHE = "getfit-meals-v3";
 const SHELL = [
   "./",
   "./index.html",
@@ -42,7 +42,7 @@ async function precache() {
     const response = await fetch("./precache.json", { cache: "no-cache" });
     if (!response.ok) return;
     const files = await response.json();
-    await cacheFiles(cache, files);
+    await cacheFiles(cache, files.filter((file) => !file.includes("/svg/")));
   } catch (error) {
     // The shell is enough for install. The rest is filled while the page is used.
   }
