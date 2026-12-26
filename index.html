@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#3880ff" />
+    <meta name="color-scheme" content="light" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="GetFit" />
+    <title>GetFit meals</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon-192.png" type="image/png" />
+    <link rel="apple-touch-icon" href="icons/icon-180.png" />
+    <link rel="stylesheet" href="vendor/ionic/css/ionic.bundle.css" />
+    <link rel="stylesheet" href="css/app.css" />
+    <script type="module" src="vendor/ionic/ionic.esm.js"></script>
+  </head>
+  <body>
+    <ion-app>
+      <ion-header>
+        <ion-toolbar>
+          <ion-buttons slot="start">
+            <ion-button id="back-btn" hidden>
+              <ion-icon slot="icon-only" name="chevron-back-outline" aria-hidden="true"></ion-icon>
+            </ion-button>
+          </ion-buttons>
+          <ion-title id="screen-title">Today</ion-title>
+          <ion-buttons slot="end">
+            <ion-button id="settings-btn" aria-label="Targets">
+              <ion-icon slot="icon-only" name="options-outline" aria-hidden="true"></ion-icon>
+            </ion-button>
+          </ion-buttons>
+        </ion-toolbar>
+      </ion-header>
+      <ion-content class="ion-padding">
+        <div id="app"></div>
+      </ion-content>
+      <ion-footer>
+        <div id="install-bar" hidden>
+          <span>Install GetFit on this phone</span>
+          <button type="button" id="install-btn">Install</button>
+        </div>
+        <ion-tab-bar id="tabbar" selected-tab="today">
+          <ion-tab-button tab="today" href="#today">
+            <ion-icon name="home-outline" aria-hidden="true"></ion-icon>
+            <ion-label>Today</ion-label>
+          </ion-tab-button>
+          <ion-tab-button tab="plan" href="#plan">
+            <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+            <ion-label>Plan</ion-label>
+          </ion-tab-button>
+          <ion-tab-button tab="foods" href="#foods">
+            <ion-icon name="restaurant-outline" aria-hidden="true"></ion-icon>
+            <ion-label>Foods</ion-label>
+          </ion-tab-button>
+          <ion-tab-button tab="shop" href="#shop">
+            <ion-icon name="cart-outline" aria-hidden="true"></ion-icon>
+            <ion-label>Shop</ion-label>
+          </ion-tab-button>
+          <ion-tab-button tab="weight" href="#weight">
+            <ion-icon name="scale-outline" aria-hidden="true"></ion-icon>
+            <ion-label>Weight</ion-label>
+          </ion-tab-button>
+        </ion-tab-bar>
+      </ion-footer>
+    </ion-app>
+    <script type="module" src="js/app.js"></script>
+    <script type="module" src="js/pwa.js"></script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+/*!
+ * (C) Ionic http://ionicframework.com - MIT License
+ */
+import{w as t}from"./p-phg7_f5q.js";import{h as o,a as e,b as n}from"./p-Cp9alGka.js";import{createGesture as r}from"./p-D4T9-RFH.js";const a=(a,s,i)=>{let c,d;const p=(t,o,e)=>{if("undefined"==typeof document)return;const n=document.elementFromPoint(t,o);n&&i(n)&&!n.disabled?n!==c&&(f(),m(n,e)):f()},m=(o,e)=>{c=o,d||(d=c);const n=c;t(()=>n.classList.add("ion-activated")),e(a)},f=(o=!1)=>{if(!c)return;const e=c;t(()=>e.classList.remove("ion-activated")),o&&d!==c&&c.click(),c=void 0};return r({el:s,gestureName:"buttonActiveDrag",threshold:0,onStart:t=>p(t.currentX,t.currentY,n),onMove:t=>p(t.currentX,t.currentY,e),onEnd:()=>{f(!0),o(a),d=void 0}})};export{a as c}

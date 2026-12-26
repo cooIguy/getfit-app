@@ -1,0 +1,12 @@
+{
+  "name": "getfit-meals",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python scripts/serve.py",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "@ionic/core": "^9.1.2"
+  }
+}
